@@ -139,7 +139,7 @@ export const PartnerLogosCarousel: React.FC = () => {
       {/* Centered Uppercase Subtitle */}
       <div className="text-center mb-5 sm:mb-7 px-4">
         <p className="font-mono text-[11px] sm:text-xs font-bold text-zinc-500 uppercase tracking-[0.25em]">
-          AUTHORIZED TIER-1 INDUSTRY &amp; TECHNOLOGY PARTNERS
+          TOP INDUSTRY PARTNERS
         </p>
       </div>
 
